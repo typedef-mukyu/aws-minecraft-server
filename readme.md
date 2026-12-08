@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This script deploys and installs a dedicated Minecraft (version 26.2) server on
+This script deploys and installs a dedicated Minecraft (version 26.4) server on
 AWS, running the application on an EC2 instance and creating the VPC infrastructure
 necessary for outside players to connect to this server. An SSH key is also created
 for remote management of this server.
